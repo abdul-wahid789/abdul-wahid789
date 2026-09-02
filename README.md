@@ -1,5 +1,3 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abdul-wahid789&label=Profile%20views&color=blue&style=flat" alt="abdul-wahid789" /> </p>
-
 <h1 align="center">Hi, I'm Abdul Wahid</h1>
 <h3 align="center">Full Stack Web Developer | React, Next.js, Node.js, MongoDB</h3>
 
@@ -92,6 +90,6 @@
     </td>
   </tr>
 </table>
-
-
+<br/>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=abdul-wahid789&label=Profile%20views&color=blue&style=flat" alt="abdul-wahid789" /> </p>
 
