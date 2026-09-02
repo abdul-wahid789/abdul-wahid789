@@ -1,6 +1,6 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=abdul-wahid789&label=Profile%20views&color=blue&style=flat" alt="abdul-wahid789" /> </p>
 
-<h1 align="center">Hi 👋, I'm Abdul Wahid</h1>
+<h1 align="center">Hi, I'm Abdul Wahid</h1>
 <h3 align="center">Full Stack Web Developer | React, Next.js, Node.js, MongoDB</h3>
 
 <table border="0" width="100%">
@@ -56,7 +56,6 @@
     <td colspan="2" valign="top">
       <h3>🏆 Achievements, streaks & velocity</h3>
       <p align="left">
-        <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abdul-wahid789&theme=tokyonight" alt="Trophies" /></a><br/><br/>
         <img src="https://streak-stats.demolab.com/?user=abdul-wahid789&theme=tokyonight&hide_border=false&cache_seconds=86400" alt="Streak Stats" /><br/><br/>
       </p>
     </td>
@@ -95,9 +94,4 @@
 </table>
 
 
-### 📈 Weekly Contribution Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abdul-wahid789&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<br />
 
