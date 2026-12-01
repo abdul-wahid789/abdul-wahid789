@@ -58,23 +58,7 @@ Currently expanding my hands-on experience across the modern JavaScript ecosyste
       </p>
     </td>
   </tr>
-  <tr>
-   <td colspan="2" valign="top">
-      <h3>📁 Featured Projects</h3>
 
-<h4>📁 <a href="https://github.com/abdul-wahid789/mentor-lagbe">MentorLagbe — Tuition & Mentorship Management Platform</a></h4>
-<p>A role-based EdTech platform for discovering tuitions, managing student applications and tutor approvals, handling Stripe subscriptions, and collecting verified student reviews.</p>
-<p><sub><b>Built with:</b> Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, Stripe, Zod</sub></p>
-
-<h4>📁 <a href="https://github.com/abdul-wahid789/booknook">BookNook — Online Book Rental Library</a></h4>
-<p>A full-stack book browsing and rental management platform featuring secure Better Auth access, dynamic catalog filtering, and an automated borrowing and return pipeline.</p>
-<p><sub><b>Built with:</b> Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, Zod</sub></p>
-
-<h4>📁 <a href="https://bazar-dor-nine-plum.vercel.app/">BazarDor (বাজার দর) — Daily Commodity Price Tracker</a></h4>
-<p>A real-time daily commodity price tracking web application featuring role-based access control and live market updates.</p>
-<p><sub><b>Built with:</b> Next.js, TypeScript, Tailwind CSS, DaisyUI, Better Auth</sub></p>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 Connect with me</h3>
