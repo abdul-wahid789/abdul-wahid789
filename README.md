@@ -32,21 +32,10 @@ Currently expanding my hands-on experience across the modern JavaScript ecosyste
 <img src="https://img.shields.io/badge/Express.js-7aa2f7.svg?style=flat&logo=express&logoColor=white" alt="Express.js"/>
 <img src="https://img.shields.io/badge/MySQL-7aa2f7.svg?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/MongoDB-7aa2f7.svg?style=flat&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Firebase-7aa2f7.svg?style=flat&logo=firebase&logoColor=white" alt="Firebase"/>
-<img src="https://img.shields.io/badge/TensorFlow-7aa2f7.svg?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/Jupyter-7aa2f7.svg?style=flat&logo=jupyter&logoColor=white" alt="Jupyter"/>
-<img src="https://img.shields.io/badge/Pandas-7aa2f7.svg?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-7aa2f7.svg?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-7aa2f7.svg?style=flat&logo=python&logoColor=white" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Keras-7aa2f7.svg?style=flat&logo=keras&logoColor=white" alt="Keras"/>
-<img src="https://img.shields.io/badge/OpenCV-7aa2f7.svg?style=flat&logo=opencv&logoColor=white" alt="OpenCV"/>
 <img src="https://img.shields.io/badge/Git-7aa2f7.svg?style=flat&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-7aa2f7.svg?style=flat&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS%20Code-7aa2f7.svg?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 <img src="https://img.shields.io/badge/Figma-7aa2f7.svg?style=flat&logo=figma&logoColor=white" alt="Figma"/>
 <img src="https://img.shields.io/badge/Adobe%20XD-7aa2f7.svg?style=flat&logo=adobexd&logoColor=white" alt="Adobe XD"/>
-<img src="https://img.shields.io/badge/Discord-7aa2f7.svg?style=flat&logo=discord&logoColor=white" alt="Discord"/>
-<img src="https://img.shields.io/badge/NPM-7aa2f7.svg?style=flat&logo=npm&logoColor=white" alt="NPM"/>
 </p>
     </td>
   </tr>
