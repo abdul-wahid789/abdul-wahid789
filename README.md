@@ -59,20 +59,20 @@ Currently expanding my hands-on experience across the modern JavaScript ecosyste
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+   <td colspan="2" valign="top">
       <h3>📁 Featured Projects</h3>
 
-<h4>📁 <a href="https://github.com/abdul-wahid789/Hospital-Management-System-Web">Hospital Management System</a></h4>
-<p>An ERP system where doctors, nurses, patients, and receptionists can manage their daily operations and records.</p>
-<p><sub><b>Built with:</b> HTML, CSS, PHP</sub></p>
+<h4>📁 <a href="https://github.com/abdul-wahid789/mentor-lagbe">MentorLagbe — Tuition & Mentorship Management Platform</a></h4>
+<p>A role-based EdTech platform for discovering tuitions, managing student applications and tutor approvals, handling Stripe subscriptions, and collecting verified student reviews.</p>
+<p><sub><b>Built with:</b> Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, Stripe, Zod</sub></p>
 
-<h4>📁 <a href="https://abdul-wahid789.github.io/Gibhub-Finder/">GitHub Finder</a></h4>
-<p>A frontend web application that fetches GitHub user data via the GitHub API and displays public repositories in a tabular format.</p>
-<p><sub><b>Built with:</b> HTML, CSS, Bootstrap, JavaScript</sub></p>
+<h4>📁 <a href="https://github.com/abdul-wahid789/booknook">BookNook — Online Book Rental Library</a></h4>
+<p>A full-stack book browsing and rental management platform featuring secure Better Auth access, dynamic catalog filtering, and an automated borrowing and return pipeline.</p>
+<p><sub><b>Built with:</b> Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB, Better Auth, Zod</sub></p>
 
-<h4>📁 <a href="https://abdul-wahid789.github.io/fifa2026/">FIFA 2026 World Cup Schedule</a></h4>
-<p>A web project featuring the 2026 FIFA World Cup match schedules customized for Bangladesh Standard Time.</p>
-<p><sub><b>Built with:</b> HTML, CSS</sub></p>
+<h4>📁 <a href="https://bazar-dor-nine-plum.vercel.app/">BazarDor (বাজার দর) — Daily Commodity Price Tracker</a></h4>
+<p>A real-time daily commodity price tracking web application featuring role-based access control and live market updates.</p>
+<p><sub><b>Built with:</b> Next.js, TypeScript, Tailwind CSS, DaisyUI, Better Auth</sub></p>
     </td>
   </tr>
   <tr>
@@ -81,7 +81,7 @@ Currently expanding my hands-on experience across the modern JavaScript ecosyste
       <p align="left">
 <a href="https://github.com/abdul-wahid789" target="_blank"><img src="https://img.shields.io/badge/GitHub-7aa2f7?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/abdul-wahid789" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://twitter.com/abdul_wahid789" target="_blank"><img src="https://img.shields.io/badge/Twitter%20%2F%20X-7aa2f7?style=flat&logo=twitter&logoColor=white" alt="Twitter / X" /></a>
+<a href="https://twitter.com/abdul_wahid789" target="_blank"><img src="https://img.shields.io/badge/Twitter%20%2F%20X-7aa2f7?style=flat&logo=twitter&logoColor=white" alt="X" /></a>
 <a href="https://instagram.com/abdul.wahid789" target="_blank"><img src="https://img.shields.io/badge/Instagram-7aa2f7?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://t.me/abdulwahid789" target="_blank"><img src="https://img.shields.io/badge/Telegram-7aa2f7?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
